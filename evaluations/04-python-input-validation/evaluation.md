@@ -1,5 +1,7 @@
 # Avaliação: Validação de Cadastro de Usuário (código gerado por IA)
 
+🇧🇷 Português · [🇺🇸 English](evaluation.en.md)
+
 **Prompt original:** "escreva uma função de validação para o cadastro
 de um novo usuário numa API: recebe um dict com 'email', 'age' e
 'website', e retorna se é válido."

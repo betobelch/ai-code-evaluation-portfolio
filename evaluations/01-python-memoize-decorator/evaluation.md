@@ -1,5 +1,7 @@
 # Avaliação: Decorator de Memoization (código gerado por IA)
 
+🇧🇷 Português · [🇺🇸 English](evaluation.en.md)
+
 **Prompt original:** "escreva um decorator de memoization em Python
 para acelerar funções puras com argumentos simples."
 

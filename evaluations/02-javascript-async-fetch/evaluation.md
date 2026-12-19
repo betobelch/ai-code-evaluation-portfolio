@@ -1,5 +1,7 @@
 # Avaliação: Busca de Usuários com `fetch` (código gerado por IA)
 
+🇧🇷 Português · [🇺🇸 English](evaluation.en.md)
+
 **Prompt original:** "escreva uma função em JavaScript que busca os
 dados de vários usuários por ID a partir de uma API e retorna um
 array com os resultados."

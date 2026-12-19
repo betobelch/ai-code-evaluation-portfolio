@@ -1,5 +1,7 @@
 # Avaliação: Query de Relatório Mensal (código gerado por IA)
 
+🇧🇷 Português · [🇺🇸 English](evaluation.en.md)
+
 **Prompt original:** "escreva uma query SQL que mostra o total gasto
 por cada cliente no mês atual, incluindo clientes que ainda não
 compraram nada."

@@ -1,5 +1,7 @@
 # Rubrica de Avaliação de Código Gerado por IA
 
+🇧🇷 Português · [🇺🇸 English](scoring-rubric.en.md)
+
 Rubrica usada para pontuar cada exemplo deste portfólio (0–10),
 pensada especificamente para os padrões de erro mais comuns em código
 gerado por assistentes de IA.
